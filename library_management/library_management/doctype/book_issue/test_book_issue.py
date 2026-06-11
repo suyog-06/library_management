@@ -1,0 +1,9 @@
+# Copyright (c) 2026, suyog kute and Contributors
+# See license.txt
+
+# import frappe
+from frappe.tests.utils import FrappeTestCase
+
+
+class TestBookIssue(FrappeTestCase):
+	pass
